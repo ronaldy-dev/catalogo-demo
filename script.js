@@ -179,7 +179,7 @@ function enviarPedidoWhatsApp() {
     if (carrinho.length === 0) return;
 
     // COLOQUE O NÚMERO DO CLIENTE AQUI (Ex: 5568999999999)
-    const numeroDono = "55689XXXXXXXX"; 
+    const numeroDono = "5568984044854"; 
 
     let mensagem = "🍔 *NOVO PEDIDO - CATÁLOGO DIGITAL*\n";
     mensagem += "------------------------------------------\n\n";
