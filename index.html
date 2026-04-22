@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Catálogo Digital - Demonstração Profissional</title>
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo-demo">
+             <i class="fas fa-store"></i>
+        </div>
+        <h1>Sua Loja Digital</h1>
+        <p class="zap-header">
+            <i class="fab fa-whatsapp"></i> (00) 00000-0000
+        </p>
+    </header>
+
+    <section class="info-container">
+        <div class="info-grid">
+
+            <div class="info-item">
+                <div class="info-circle"><i class="fas fa-motorcycle"></i></div>
+                <div class="info-text">
+                    <strong>Entrega</strong>
+                    <span>Rápida e Segura</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-circle"><i class="fas fa-credit-card"></i></div>
+                <div class="info-text">
+                    <strong>Pagamento</strong>
+                    <span>Pix e Cartões</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-circle"><i class="fas fa-clock"></i></div>
+                <div class="info-text">
+                    <strong>Horário</strong>
+                    <span>Consulte Disponibilidade</span>
+                </div>
+            </div>
+
+            <div class="info-item">
+                <div class="info-circle"><i class="fas fa-map-marker-alt"></i></div>
+                <div class="info-text">
+                    <strong>Localização</strong>
+                    <span>Sua Cidade / Região</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <nav class="categorias">
+        <button class="active" onclick="filtrar('todos')">Tudo</button>
+        <button onclick="filtrar('hamburguer')">Hambúrgueres</button>
+        <button onclick="filtrar('pizza')">Pizzas</button>
+        <button onclick="filtrar('sorvete')">Açaí/Sorvetes</button>
+        <button onclick="filtrar('bebidas')">Bebidas</button>
+    </nav>
+
+    <main id="lista-produtos">
+        </main>
+
+    <div id="carrinho-flutuante" style="display: none;">
+        <div id="resumo-carrinho">
+            <span class="badge-itens" id="itens-carrinho">0</span>
+            <span id="total-carrinho">R$ 0,00</span>
+        </div>
+
+        <button id="btn-finalizar" onclick="abrirModal()">
+            Ver Pedido <i class="fa fa-shopping-basket"></i>
+        </button>
+    </div>
+
+    <div id="modal-carrinho" class="modal">
+        <div class="modal-content">
+
+            <h2>Resumo do Pedido</h2>
+
+            <div id="lista-resumo"></div>
+
+            <div class="aviso-entrega">
+                <p>
+                    <i class="fas fa-info-circle"></i> 
+                    <strong>Informação:</strong> Taxas de entrega e tempo de espera a combinar via WhatsApp.
+                </p>
+            </div>
+
+            <div class="total-container">
+                <strong>Total:</strong>
+                <span id="total-modal">R$ 0,00</span>
+            </div>
+
+            <div class="modal-actions">
+                <button class="btn-close" onclick="fecharModal()">Adicionar mais</button>
+                <button class="btn-finish" onclick="enviarPedidoWhatsApp()">Finalizar no WhatsApp</button>
+            </div>
+
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
